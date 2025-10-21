@@ -144,3 +144,7 @@ class Config:
 Config.ensure_directories()
 
 
+
+
+if __name__ == "__main__":
+    pass

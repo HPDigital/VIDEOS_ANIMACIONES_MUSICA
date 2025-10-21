@@ -587,3 +587,7 @@ class AnimationRenderer:
         gc.collect()
 
 
+
+
+if __name__ == "__main__":
+    pass

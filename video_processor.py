@@ -236,3 +236,7 @@ class VideoProcessor:
                 print(f"[CLEANUP] No se pudo reemplazar/borrar archivos: {e}")
 
 
+
+
+if __name__ == "__main__":
+    pass
